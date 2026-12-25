@@ -1,13 +1,13 @@
 {
-  "upd": "25 Nov 2026",
-  "src": {"name": "Free Press Journal Marathi (WRD)", "url": "https://marathi.freepressjournal.in/maharashtra/maharashtra-water-crisis-2026-dam-storage-drops-by-28-percentage-points-only-62-percent-water-left-in-3042-dams"},
+  "upd": "9 Dec 2026",
+  "src": {"name": "Pudhari (WRD)", "url": "https://pudhari.news/features/bahar/drought-a-failure-of-rainfall-or-water-management-ap84"},
   "r": {
-    "mh": [62, 90],
-    "konkan": [80, 92.30],
-    "pune": [72, 93.48],
+    "mh": [58.62, 88.84],
+    "konkan": [76.41, 92.30],
+    "pune": [68.26, 93.48],
     "nashik": [71, 83.92],
-    "mw": [34, 89],
-    "amr": [51, 84.70],
-    "ngp": [55, 86.29]
+    "mw": [30.82, 89],
+    "amr": [48.54, 84.70],
+    "ngp": [54.60, 86.29]
   }
 }
