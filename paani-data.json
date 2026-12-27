@@ -1,13 +1,13 @@
 {
-  "upd": "9 Dec 2026",
-  "src": {"name": "Pudhari (WRD)", "url": "https://pudhari.news/features/bahar/drought-a-failure-of-rainfall-or-water-management-ap84"},
+  "upd": "25 Dec 2026",
+  "src": {"name": "The Hitavada (WRD)", "url": "https://www.thehitavada.com/Encyc/2026/12/26/nagpur-divn-dams-hold-5281-totladoh-drops-to-1902.html"},
   "r": {
-    "mh": [58.62, 88.84],
-    "konkan": [76.41, 92.30],
-    "pune": [68.26, 93.48],
-    "nashik": [71, 83.92],
-    "mw": [30.82, 89],
-    "amr": [48.54, 84.70],
-    "ngp": [54.60, 86.29]
+    "mh": [54.12, 85.51],
+    "konkan": [72.37, 80.17],
+    "pune": [62.91, 85.18],
+    "nashik": [59.31, 88.69],
+    "mw": [27.40, 86.86],
+    "amr": [46.30, 84.75],
+    "ngp": [52.81, 85.26]
   }
 }
